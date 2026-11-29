@@ -1,0 +1,27 @@
+# Local Python environment and caches
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Private recordings and generated artifacts
+recordings/
+outputs/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+
+# Local credentials and editor/agent configuration
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
